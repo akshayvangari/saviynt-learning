@@ -1,0 +1,5 @@
+**different ways to create user:**
+
+1. create user by ui
+2. SMTP
+3. delimited file
